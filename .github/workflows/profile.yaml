@@ -1,0 +1,69 @@
+name: Profile assets
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/profile.yaml']
+
+permissions:
+  contents: write
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts
+      - name: GitHub contribution calendar and repository languages
+        id: github_card
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_GH_TOKEN: ${{ secrets.PROFILE_GH_TOKEN }}
+        run: python3 scripts/render_profile.py github
+      - name: WakaTime activity
+        id: waka
+        continue-on-error: true
+        env:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+        run: python3 scripts/render_profile.py waka
+      - name: Generate both snake themes
+        id: snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
+      - name: Validate snake output
+        if: steps.snake.outcome == 'success'
+        id: validate
+        continue-on-error: true
+        run: python3 scripts/check_snake.py
+      - name: Publish successful updates only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SNAKE: ${{ steps.validate.outcome }}
+        run: |
+          if [ "$SNAKE" = success ]; then
+            cp dist/snake{,-dark}.svg assets/
+          fi
+          git add -- assets/{github,waka,snake,snake-dark}.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs(readme): :zap: 自动更新主页统计图和贪吃蛇动画'
+          git -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+      - name: Report any stale assets
+        if: steps.github_card.outcome != 'success' || steps.waka.outcome != 'success' || steps.validate.outcome != 'success'
+        run: exit 1

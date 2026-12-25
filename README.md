@@ -34,9 +34,9 @@
 ### 🚧 开源贡献
 - 过去的一年里，在Github上做了这些贡献
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tianran-W/Tianran-W/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tianran-W/Tianran-W/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Tianran-W/Tianran-W/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake.svg">
+    <img alt="github contribution grid snake animation" src="assets/snake.svg">
   </picture>
 - 目前主要维护社团参加RoboMaster比赛雷达站的工程，如果能做到满意的效果会开源出来
 - 同时以学校的软工课设为引子，我决定为机器人队制作一个仓管系统，目前分为前端[Valet](https://github.com/Tianran-W/Valet)和后端[Butler](https://github.com/Tianran-W/Butler)分别进行开发
@@ -48,33 +48,6 @@
 
 ### 🕒 个人统计数据
 
-<!--START_SECTION:waka-->
+![GitHub 贡献趋势与仓库语言分布](assets/github.svg)
 
-```rust
-From: 03 January 2025 - To: 30 October 2026
-
-Total Time: 2,451 hrs 46 mins
-
-Go                         554 hrs 21 mins       ⣿⣿⣿⣿⣿⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   20.82 %
-Markdown                   388 hrs 42 mins       ⣿⣿⣿⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   14.60 %
-C++                        238 hrs 52 mins       ⣿⣿⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   08.97 %
-Dart                       232 hrs 43 mins       ⣿⣿⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   08.74 %
-Python                     217 hrs 8 mins        ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   08.16 %
-```
-
-<!--END_SECTION:waka-->
-
-<div class="card-container" style="display:flex;justify-content:space-between;align-items:center;">
-    <a href="https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only">
-        <img src="https://github-readme-stats.vercel.app/api?username=Tianran-W&show_icons=true&custom_title=Github统计数据&locale=cn&theme=default#gh-light-mode-only" alt="Tianran's GitHub stats">
-    </a>
-    <a href="https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only">
-        <img src="https://github-readme-stats.vercel.app/api?username=Tianran-W&show_icons=true&custom_title=Github统计数据&locale=cn&theme=dark#gh-dark-mode-only" alt="Tianran's GitHub stats">
-    </a>
-    <a href="https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tianran-W&layout=compact&locale=cn&theme=default#gh-light-mode-only" alt="Top Langs">
-    </a>
-    <a href="https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tianran-W&layout=compact&locale=cn&theme=dark#gh-dark-mode-only" alt="Top Langs">
-    </a>
-</div>
+![WakaTime 编程时长与语言分布](assets/waka.svg)
