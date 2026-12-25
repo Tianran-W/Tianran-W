@@ -1,93 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="350" viewBox="0 0 820 350" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img">
 <title>GitHub · 2025-12-21 — 2026-12-25</title>
+<desc>每周贡献 · 最近 52 周。语言占比 · 自有已授权仓库，按代码字节计，排除 Fork</desc>
 <style>text{font-family:system-ui,sans-serif;fill:#1f303f;font-variant-numeric:tabular-nums}
+.accent{fill:#185fc4}.gain{fill:#087954}.loss{fill:#c64543}
 .sub{fill:#58697b}.panel{fill:#fff;stroke:#d7dfe6}.line{stroke:#e3e8ed}
-@media(prefers-color-scheme:dark){text{fill:#e6edf3}.sub{fill:#a2afbf}.panel{fill:#0d1117;stroke:#30363d}.line{stroke:#30363d}}</style>
-<rect class="panel" x="1" y="1" rx="15" width="818" height="348"/>
-<text x="28" y="36" font-size="21" font-weight="650" text-anchor="start">GitHub</text>
-<text x="792" y="35" font-size="14" class="sub" text-anchor="end">2025-12-21 — 2026-12-25</text>
-<text x="28" y="68" font-size="14" class="sub" text-anchor="start">总贡献</text>
-<text x="28" y="99" font-size="26" font-weight="650" text-anchor="start">122</text>
-<text x="219" y="68" font-size="14" class="sub" text-anchor="start">活跃天数</text>
-<text x="219" y="99" font-size="26" font-weight="650" text-anchor="start">46</text>
-<text x="410" y="68" font-size="14" class="sub" text-anchor="start">已授权仓库</text>
-<text x="410" y="99" font-size="26" font-weight="650" text-anchor="start">32</text>
-<text x="601" y="68" font-size="14" class="sub" text-anchor="start">Stars</text>
-<text x="601" y="99" font-size="26" font-weight="650" text-anchor="start">25</text>
-<text x="28" y="136" font-size="14" font-weight="650" text-anchor="start">每周贡献 · 最近 52 周</text>
-<text x="792" y="136" font-size="14" class="sub" text-anchor="end">峰值 32 次</text>
-<rect x="29.47" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="44.16" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="58.85" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="73.55" y="199.16" width="11.75" height="18.84" rx="2" fill="#168a85"><title>9.0</title></rect>
-<rect x="88.24" y="211.72" width="11.75" height="6.28" rx="2" fill="#168a85"><title>3.0</title></rect>
-<rect x="102.93" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="117.62" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="132.32" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="147.01" y="207.53" width="11.75" height="10.47" rx="2" fill="#168a85"><title>5.0</title></rect>
-<rect x="161.70" y="205.44" width="11.75" height="12.56" rx="2" fill="#168a85"><title>6.0</title></rect>
-<rect x="176.39" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="191.08" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="205.78" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="220.47" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="235.16" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="249.85" y="211.72" width="11.75" height="6.28" rx="2" fill="#168a85"><title>3.0</title></rect>
-<rect x="264.55" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="279.24" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="293.93" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="308.62" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="323.32" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="338.01" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="352.70" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="367.39" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="382.08" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="396.78" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="411.47" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="426.16" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="440.85" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="455.55" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="470.24" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="484.93" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="499.62" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="514.32" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="529.01" y="213.81" width="11.75" height="4.19" rx="2" fill="#168a85"><title>2.0</title></rect>
-<rect x="543.70" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="558.39" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="573.08" y="186.59" width="11.75" height="31.41" rx="2" fill="#168a85"><title>15.0</title></rect>
-<rect x="587.78" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="602.47" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="617.16" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="631.85" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="646.55" y="213.81" width="11.75" height="4.19" rx="2" fill="#168a85"><title>2.0</title></rect>
-<rect x="661.24" y="151.00" width="11.75" height="67.00" rx="2" fill="#168a85"><title>32.0</title></rect>
-<rect x="675.93" y="174.03" width="11.75" height="43.97" rx="2" fill="#168a85"><title>21.0</title></rect>
-<rect x="690.62" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="705.32" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="720.01" y="215.91" width="11.75" height="2.09" rx="2" fill="#168a85"><title>1.0</title></rect>
-<rect x="734.70" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="749.39" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="764.08" y="218.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0.0</title></rect>
-<rect x="778.78" y="192.88" width="11.75" height="25.12" rx="2" fill="#168a85"><title>12.0</title></rect>
-<path class="line" d="M28 219H792"/>
-<text x="28" y="239" font-size="12" class="sub" text-anchor="start">52 周前</text>
-<text x="792" y="239" font-size="12" class="sub" text-anchor="end">本周</text>
-<text x="28" y="274" font-size="14" font-weight="650" text-anchor="start">语言占比 · 自有已授权仓库，按代码字节计，排除 Fork</text>
-<rect x="28.00" y="288" width="295.58" height="10" fill="#168a85"/>
-<circle cx="32" cy="321" r="4" fill="#168a85"/>
-<text x="41" y="325" font-size="12" class="sub" text-anchor="start">Jupyter N… 38.7%</text>
-<rect x="323.58" y="288" width="130.40" height="10" fill="#5387e6"/>
-<circle cx="159" cy="321" r="4" fill="#5387e6"/>
-<text x="168" y="325" font-size="12" class="sub" text-anchor="start">C 17.1%</text>
-<rect x="453.98" y="288" width="65.50" height="10" fill="#a078cf"/>
-<circle cx="286" cy="321" r="4" fill="#a078cf"/>
-<text x="295" y="325" font-size="12" class="sub" text-anchor="start">C++ 8.6%</text>
-<rect x="519.47" y="288" width="59.65" height="10" fill="#d98b36"/>
-<circle cx="413" cy="321" r="4" fill="#d98b36"/>
-<text x="422" y="325" font-size="12" class="sub" text-anchor="start">Go 7.8%</text>
-<rect x="579.12" y="288" width="42.22" height="10" fill="#d16b80"/>
-<circle cx="540" cy="321" r="4" fill="#d16b80"/>
-<text x="549" y="325" font-size="12" class="sub" text-anchor="start">Java 5.5%</text>
-<rect x="621.34" y="288" width="170.66" height="10" fill="#8895a6"/>
-<circle cx="667" cy="321" r="4" fill="#8895a6"/>
-<text x="676" y="325" font-size="12" class="sub" text-anchor="start">其余 22.3%</text>
+@media(prefers-color-scheme:dark){text{fill:#e6edf3}.accent{fill:#79b3ff}.gain{fill:#58d7a7}.loss{fill:#ff8f87}.sub{fill:#a2afbf}.panel{fill:#0d1117;stroke:#30363d}.line{stroke:#30363d}}</style>
+<rect class="panel" x="1" y="1" rx="15" width="818" height="298"/>
+<text x="28" y="34" font-size="20" font-weight="700" class="main" text-anchor="start">GitHub</text>
+<text x="792" y="33" font-size="13" font-weight="400" class="sub" text-anchor="end">2025-12-21 — 2026-12-25</text>
+<text x="28" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">总贡献</text>
+<text x="28" y="98" font-size="30" font-weight="700" class="gain" text-anchor="start">123</text>
+<text x="219" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">活跃天数</text>
+<text x="219" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">46</text>
+<text x="410" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">已授权仓库</text>
+<text x="410" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">32</text>
+<text x="601" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">Stars</text>
+<text x="601" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">25</text>
+<rect x="29.47" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="44.16" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="58.85" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="73.55" y="178.12" width="11.75" height="16.88" rx="2" fill="#168a85"><title>9 次</title></rect>
+<rect x="88.24" y="189.38" width="11.75" height="5.62" rx="2" fill="#168a85"><title>3 次</title></rect>
+<rect x="102.93" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="117.62" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="132.32" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="147.01" y="185.62" width="11.75" height="9.38" rx="2" fill="#168a85"><title>5 次</title></rect>
+<rect x="161.70" y="183.75" width="11.75" height="11.25" rx="2" fill="#168a85"><title>6 次</title></rect>
+<rect x="176.39" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="191.08" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="205.78" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="220.47" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="235.16" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="249.85" y="189.38" width="11.75" height="5.62" rx="2" fill="#168a85"><title>3 次</title></rect>
+<rect x="264.55" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="279.24" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="293.93" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="308.62" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="323.32" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="338.01" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="352.70" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="367.39" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="382.08" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="396.78" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="411.47" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="426.16" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="440.85" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="455.55" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="470.24" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="484.93" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="499.62" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="514.32" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="529.01" y="191.25" width="11.75" height="3.75" rx="2" fill="#168a85"><title>2 次</title></rect>
+<rect x="543.70" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="558.39" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="573.08" y="166.88" width="11.75" height="28.12" rx="2" fill="#168a85"><title>15 次</title></rect>
+<rect x="587.78" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="602.47" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="617.16" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="631.85" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="646.55" y="191.25" width="11.75" height="3.75" rx="2" fill="#168a85"><title>2 次</title></rect>
+<rect x="661.24" y="135.00" width="11.75" height="60.00" rx="2" fill="#168a85"><title>32 次</title></rect>
+<text x="667" y="126" font-size="14" font-weight="700" class="gain" text-anchor="middle">32 次</text>
+<rect x="675.93" y="155.62" width="11.75" height="39.38" rx="2" fill="#168a85"><title>21 次</title></rect>
+<rect x="690.62" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="705.32" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="720.01" y="193.12" width="11.75" height="1.88" rx="2" fill="#168a85"><title>1 次</title></rect>
+<rect x="734.70" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="749.39" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="764.08" y="195.00" width="11.75" height="0.00" rx="2" fill="#168a85"><title>0 次</title></rect>
+<rect x="778.78" y="170.62" width="11.75" height="24.38" rx="2" fill="#168a85"><title>13 次</title></rect>
+<path class="line" d="M28 196H792"/>
+<text x="28" y="216" font-size="12" font-weight="400" class="sub" text-anchor="start">12/27</text>
+<text x="219" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">03/28</text>
+<text x="410" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">06/27</text>
+<text x="601" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">09/25</text>
+<text x="792" y="216" font-size="12" font-weight="400" class="sub" text-anchor="end">12/25</text>
+<rect x="28.00" y="238" width="295.58" height="10" fill="#168a85"/>
+<circle cx="32" cy="271" r="4" fill="#168a85"/>
+<text x="41" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Jupyter 38.7%</text>
+<rect x="323.58" y="238" width="130.40" height="10" fill="#5387e6"/>
+<circle cx="159" cy="271" r="4" fill="#5387e6"/>
+<text x="168" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">C 17.1%</text>
+<rect x="453.98" y="238" width="65.50" height="10" fill="#a078cf"/>
+<circle cx="286" cy="271" r="4" fill="#a078cf"/>
+<text x="295" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">C++ 8.6%</text>
+<rect x="519.47" y="238" width="59.65" height="10" fill="#d98b36"/>
+<circle cx="413" cy="271" r="4" fill="#d98b36"/>
+<text x="422" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Go 7.8%</text>
+<rect x="579.12" y="238" width="42.22" height="10" fill="#d16b80"/>
+<circle cx="540" cy="271" r="4" fill="#d16b80"/>
+<text x="549" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Java 5.5%</text>
+<rect x="621.34" y="238" width="170.66" height="10" fill="#8895a6"/>
+<circle cx="667" cy="271" r="4" fill="#8895a6"/>
+<text x="676" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">其余 22.3%</text>
 </svg>

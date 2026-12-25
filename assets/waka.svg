@@ -1,51 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="350" viewBox="0 0 820 350" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img">
 <title>WakaTime · 统计截至 2026-12-24</title>
+<desc>每月编程时长 · 最近 12 个完整月。语言占比 · 最近 30 天，按记录时长计，排除 Other</desc>
 <style>text{font-family:system-ui,sans-serif;fill:#1f303f;font-variant-numeric:tabular-nums}
+.accent{fill:#185fc4}.gain{fill:#087954}.loss{fill:#c64543}
 .sub{fill:#58697b}.panel{fill:#fff;stroke:#d7dfe6}.line{stroke:#e3e8ed}
-@media(prefers-color-scheme:dark){text{fill:#e6edf3}.sub{fill:#a2afbf}.panel{fill:#0d1117;stroke:#30363d}.line{stroke:#30363d}}</style>
-<rect class="panel" x="1" y="1" rx="15" width="818" height="348"/>
-<text x="28" y="36" font-size="21" font-weight="650" text-anchor="start">WakaTime</text>
-<text x="792" y="35" font-size="14" class="sub" text-anchor="end">统计截至 2026-12-24</text>
-<text x="28" y="68" font-size="14" class="sub" text-anchor="start">累计时长</text>
-<text x="28" y="99" font-size="26" font-weight="650" text-anchor="start">2,576.4 h</text>
-<text x="282" y="68" font-size="14" class="sub" text-anchor="start">近 30 天</text>
-<text x="282" y="99" font-size="26" font-weight="650" text-anchor="start">4.7 h</text>
-<text x="536" y="68" font-size="14" class="sub" text-anchor="start">日均 · 30 天</text>
-<text x="536" y="99" font-size="26" font-weight="650" text-anchor="start">0.2 h</text>
-<text x="28" y="136" font-size="14" font-weight="650" text-anchor="start">每月编程时长 · 最近 12 个完整月</text>
-<text x="792" y="136" font-size="14" class="sub" text-anchor="end">峰值 241.8 h</text>
-<rect x="34.37" y="190.30" width="50.93" height="27.70" rx="2" fill="#5387e6"><title>100.0</title></rect>
-<rect x="98.03" y="185.30" width="50.93" height="32.70" rx="2" fill="#5387e6"><title>118.0</title></rect>
-<rect x="161.70" y="196.25" width="50.93" height="21.75" rx="2" fill="#5387e6"><title>78.5</title></rect>
-<rect x="225.37" y="198.38" width="50.93" height="19.62" rx="2" fill="#5387e6"><title>70.8</title></rect>
-<rect x="289.03" y="172.59" width="50.93" height="45.41" rx="2" fill="#5387e6"><title>163.9</title></rect>
-<rect x="352.70" y="168.08" width="50.93" height="49.92" rx="2" fill="#5387e6"><title>180.2</title></rect>
-<rect x="416.37" y="175.55" width="50.93" height="42.45" rx="2" fill="#5387e6"><title>153.2</title></rect>
-<rect x="480.03" y="170.63" width="50.93" height="47.37" rx="2" fill="#5387e6"><title>171.0</title></rect>
-<rect x="543.70" y="151.00" width="50.93" height="67.00" rx="2" fill="#5387e6"><title>241.8</title></rect>
-<rect x="607.37" y="174.07" width="50.93" height="43.93" rx="2" fill="#5387e6"><title>158.6</title></rect>
-<rect x="671.03" y="171.51" width="50.93" height="46.49" rx="2" fill="#5387e6"><title>167.8</title></rect>
-<rect x="734.70" y="184.07" width="50.93" height="33.93" rx="2" fill="#5387e6"><title>122.5</title></rect>
-<path class="line" d="M28 219H792"/>
-<text x="28" y="239" font-size="12" class="sub" text-anchor="start">2025-12</text>
-<text x="792" y="239" font-size="12" class="sub" text-anchor="end">2026-11</text>
-<text x="28" y="274" font-size="14" font-weight="650" text-anchor="start">语言占比 · 最近 30 天，按记录时长计，排除 Other</text>
-<rect x="28.00" y="288" width="449.13" height="10" fill="#168a85"/>
-<circle cx="32" cy="321" r="4" fill="#168a85"/>
-<text x="41" y="325" font-size="12" class="sub" text-anchor="start">Markdown 58.8%</text>
-<rect x="477.13" y="288" width="220.81" height="10" fill="#5387e6"/>
-<circle cx="159" cy="321" r="4" fill="#5387e6"/>
-<text x="168" y="325" font-size="12" class="sub" text-anchor="start">Bash 28.9%</text>
-<rect x="697.94" y="288" width="78.67" height="10" fill="#a078cf"/>
-<circle cx="286" cy="321" r="4" fill="#a078cf"/>
-<text x="295" y="325" font-size="12" class="sub" text-anchor="start">YAML 10.3%</text>
-<rect x="776.61" y="288" width="14.93" height="10" fill="#d98b36"/>
-<circle cx="413" cy="321" r="4" fill="#d98b36"/>
-<text x="422" y="325" font-size="12" class="sub" text-anchor="start">Go 2.0%</text>
-<rect x="791.55" y="288" width="0.29" height="10" fill="#d16b80"/>
-<circle cx="540" cy="321" r="4" fill="#d16b80"/>
-<text x="549" y="325" font-size="12" class="sub" text-anchor="start">JSON with… &lt;0.1%</text>
-<rect x="791.83" y="288" width="0.17" height="10" fill="#8895a6"/>
-<circle cx="667" cy="321" r="4" fill="#8895a6"/>
-<text x="676" y="325" font-size="12" class="sub" text-anchor="start">其余 &lt;0.1%</text>
+@media(prefers-color-scheme:dark){text{fill:#e6edf3}.accent{fill:#79b3ff}.gain{fill:#58d7a7}.loss{fill:#ff8f87}.sub{fill:#a2afbf}.panel{fill:#0d1117;stroke:#30363d}.line{stroke:#30363d}}</style>
+<rect class="panel" x="1" y="1" rx="15" width="818" height="298"/>
+<text x="28" y="34" font-size="20" font-weight="700" class="main" text-anchor="start">WakaTime</text>
+<text x="792" y="33" font-size="13" font-weight="400" class="sub" text-anchor="end">统计截至 2026-12-24</text>
+<text x="28" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">累计时长</text>
+<text x="28" y="98" font-size="30" font-weight="700" class="accent" text-anchor="start">2,576.4 h</text>
+<text x="282" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">近 30 天</text>
+<text x="282" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">4.7 h</text>
+<text x="536" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">日均 · 30 天</text>
+<text x="536" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">0.2 h</text>
+<rect x="34.37" y="170.19" width="50.93" height="24.81" rx="2" fill="#5387e6"><title>100.0 h</title></rect>
+<rect x="98.03" y="165.72" width="50.93" height="29.28" rx="2" fill="#5387e6"><title>118.0 h</title></rect>
+<rect x="161.70" y="175.52" width="50.93" height="19.48" rx="2" fill="#5387e6"><title>78.5 h</title></rect>
+<rect x="225.37" y="177.43" width="50.93" height="17.57" rx="2" fill="#5387e6"><title>70.8 h</title></rect>
+<rect x="289.03" y="154.33" width="50.93" height="40.67" rx="2" fill="#5387e6"><title>163.9 h</title></rect>
+<rect x="352.70" y="150.29" width="50.93" height="44.71" rx="2" fill="#5387e6"><title>180.2 h</title></rect>
+<rect x="416.37" y="156.99" width="50.93" height="38.01" rx="2" fill="#5387e6"><title>153.2 h</title></rect>
+<rect x="480.03" y="152.58" width="50.93" height="42.42" rx="2" fill="#5387e6"><title>171.0 h</title></rect>
+<rect x="543.70" y="135.00" width="50.93" height="60.00" rx="2" fill="#5387e6"><title>241.8 h</title></rect>
+<text x="569" y="126" font-size="14" font-weight="700" class="accent" text-anchor="middle">241.8 h</text>
+<rect x="607.37" y="155.66" width="50.93" height="39.34" rx="2" fill="#5387e6"><title>158.6 h</title></rect>
+<rect x="671.03" y="153.37" width="50.93" height="41.63" rx="2" fill="#5387e6"><title>167.8 h</title></rect>
+<rect x="734.70" y="164.62" width="50.93" height="30.38" rx="2" fill="#5387e6"><title>122.5 h</title></rect>
+<path class="line" d="M28 196H792"/>
+<text x="60" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">2025.12</text>
+<text x="124" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">2026.01</text>
+<text x="187" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">2月</text>
+<text x="251" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">3月</text>
+<text x="314" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">4月</text>
+<text x="378" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">5月</text>
+<text x="442" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">6月</text>
+<text x="506" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">7月</text>
+<text x="569" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">8月</text>
+<text x="633" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">9月</text>
+<text x="696" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">10月</text>
+<text x="760" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">11月</text>
+<rect x="28.00" y="238" width="449.13" height="10" fill="#168a85"/>
+<circle cx="32" cy="271" r="4" fill="#168a85"/>
+<text x="41" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Markdown 58.8%</text>
+<rect x="477.13" y="238" width="220.81" height="10" fill="#5387e6"/>
+<circle cx="159" cy="271" r="4" fill="#5387e6"/>
+<text x="168" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Bash 28.9%</text>
+<rect x="697.94" y="238" width="78.67" height="10" fill="#a078cf"/>
+<circle cx="286" cy="271" r="4" fill="#a078cf"/>
+<text x="295" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">YAML 10.3%</text>
+<rect x="776.61" y="238" width="14.93" height="10" fill="#d98b36"/>
+<circle cx="413" cy="271" r="4" fill="#d98b36"/>
+<text x="422" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Go 2.0%</text>
+<rect x="791.55" y="238" width="0.29" height="10" fill="#d16b80"/>
+<circle cx="540" cy="271" r="4" fill="#d16b80"/>
+<text x="549" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">JSONC &lt;0.1%</text>
+<rect x="791.83" y="238" width="0.17" height="10" fill="#8895a6"/>
+<circle cx="667" cy="271" r="4" fill="#8895a6"/>
+<text x="676" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">其余 &lt;0.1%</text>
 </svg>
