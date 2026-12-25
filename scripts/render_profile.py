@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import sys
 import time
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape
@@ -113,10 +114,14 @@ def waka():
         if delay:
             time.sleep(delay)
         for i in sorted(pending):
+            time.sleep(3)
             try:
                 trend[i] = stats(months[i], waits=(0,))['total_seconds'] / 3600
             except (KeyError, OSError, ValueError) as err:
-                if isinstance(err, ValueError) and delay != 30:
+                transient = isinstance(err, (ValueError, OSError))
+                if isinstance(err, HTTPError):
+                    transient = err.code == 429 or err.code >= 500
+                if transient and delay != 30:
                     continue
                 print(f'::warning::{months[i]} unavailable: {type(err).__name__} {getattr(err, "code", "")}')
             pending.remove(i)
@@ -184,7 +189,8 @@ def card(title, subtitle, metrics, trend_title, trend, start, end, label, langs)
             lx = 32 + i * (764 // len(top))
             parts.append(f'<circle cx="{lx}" cy="{y+47}" r="4" fill="{COLORS[i]}"/>')
             short = name if len(name) <= 10 else name[:9] + '…'
-            text(lx+9, y+51, f'{short} {value/total:.1%}', 12)
+            share = '<0.1%' if value/total < .001 else f'{value/total:.1%}'
+            text(lx+9, y+51, f'{short} {share}', 12)
     return '\n'.join(parts + ['</svg>\n'])
 
 

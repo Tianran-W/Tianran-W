@@ -23,8 +23,9 @@ class ProfileTest(unittest.TestCase):
         self.assertIn('暂无语言记录', svg)
         self.assertEqual(fetch.call_args.args[2]['variables']['privacy'], 'PUBLIC')
 
+    @patch.object(p.time, 'sleep')
     @patch.object(p, 'stats')
-    def test_waka(self, stats):
+    def test_waka(self, stats, sleep):
         data = {'end': '2026-12-23T23:59:59Z', 'total_seconds': 36000,
                 'languages': [{'name': 'A&B', 'total_seconds': 36000}], 'projects': ['SECRET']}
         data['languages'].append({'name': 'Other', 'total_seconds': 80000})
@@ -34,10 +35,12 @@ class ProfileTest(unittest.TestCase):
         self.assertIn('A&amp;B 100.0%', svg)
         self.assertNotIn('SECRET', svg)
         self.assertIn('12 个完整月', svg)
-        stats.side_effect = [data, data, OSError()] + [data] * 11
+        stats.side_effect = [data, data, OSError()] + [data] * 11 + [data]
+        self.assertNotIn(">—</text>", p.waka())
+        stats.side_effect = [data, data, OSError()] + [data] * 11 + [OSError()] * 2
         with patch("builtins.print"):
             self.assertIn(">—</text>", p.waka())
-        stats.side_effect = [data, data] + [OSError()] * 12
+        stats.side_effect = [data, data] + [OSError()] * 36
         with patch("builtins.print"):
             self.assertNotIn("12 个完整月", p.waka())
 
