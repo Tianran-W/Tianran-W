@@ -77,9 +77,9 @@ def github():
                 f'语言占比 · 自有{scope}仓库，按代码字节计，排除 Fork', langs)
 
 
-def stats(period):
+def stats(period, waits=(0, 5, 15)):
     url = 'https://api.wakatime.com/api/v1/users/current/stats/' + period
-    for wait in (0, 5, 15):
+    for wait in waits:
         if wait:
             time.sleep(wait)
         data = request(url, os.getenv('WAKATIME_API_KEY'))['data']
@@ -102,19 +102,32 @@ def waka():
     recent = stats('last_30_days')
     langs = Counter()
     for item in recent['languages']:
-        langs[item['name']] += item['total_seconds']
+        if item['name'] != 'Other':
+            langs[item['name']] += item['total_seconds']
     months = month_keys(TODAY)
-    try:
-        trend = [stats(m)['total_seconds'] / 3600 for m in months]
-    except (ValueError, KeyError, OSError) as err:
-        print('::warning::Monthly data unavailable; displaying summary only.', getattr(err, 'code', ''))
+    trend = [None] * len(months)
+    pending = set(range(len(months)))
+    for delay in (0, 15, 30):
+        if not pending:
+            break
+        if delay:
+            time.sleep(delay)
+        for i in sorted(pending):
+            try:
+                trend[i] = stats(months[i], waits=(0,))['total_seconds'] / 3600
+            except (KeyError, OSError, ValueError) as err:
+                if isinstance(err, ValueError) and delay != 30:
+                    continue
+                print(f'::warning::{months[i]} unavailable: {type(err).__name__} {getattr(err, "code", "")}')
+            pending.remove(i)
+    if all(v is None for v in trend):
         trend = []
     return card('WakaTime', '统计截至 ' + date.fromisoformat(recent['end'][:10]).isoformat(),
                 [('累计时长', hours(lifetime['total_seconds'])),
                  ('近 30 天', hours(recent['total_seconds'])),
                  ('日均 · 30 天', hours(recent['total_seconds']/30))],
                 '每月编程时长 · 最近 12 个完整月', trend, months[0], months[-1],
-                '语言占比 · 最近 30 天，按记录时长计', langs)
+                '语言占比 · 最近 30 天，按记录时长计，排除 Other', langs)
 
 
 def card(title, subtitle, metrics, trend_title, trend, start, end, label, langs):
@@ -139,10 +152,13 @@ def card(title, subtitle, metrics, trend_title, trend, start, end, label, langs)
         text(x, 99, f'{value:,}' if isinstance(value, int) else value, 26, True)
     if trend:
         text(28, 136, trend_title, 14, True)
-        peak = max(trend)
+        peak = max(v for v in trend if v is not None)
         text(792, 136, f'峰值 {peak:,.1f} h' if title == 'WakaTime' else f'峰值 {peak:,} 次', right=True)
         width = 764 / len(trend)
         for i, v in enumerate(trend):
+            if v is None:
+                text(round(28 + width * (i + .5)), 206, '—', 12)
+                continue
             h = 67 * v / (peak or 1)
             x = 28 + width * (i + .1)
             color = '#168a85' if title == 'GitHub' else '#5387e6'

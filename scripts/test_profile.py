@@ -27,13 +27,17 @@ class ProfileTest(unittest.TestCase):
     def test_waka(self, stats):
         data = {'end': '2026-12-23T23:59:59Z', 'total_seconds': 36000,
                 'languages': [{'name': 'A&B', 'total_seconds': 36000}], 'projects': ['SECRET']}
+        data['languages'].append({'name': 'Other', 'total_seconds': 80000})
         stats.return_value = data
         svg = p.waka()
         p.ET.fromstring(svg)
-        self.assertIn('A&amp;B', svg)
+        self.assertIn('A&amp;B 100.0%', svg)
         self.assertNotIn('SECRET', svg)
         self.assertIn('12 个完整月', svg)
-        stats.side_effect = [data, data, OSError()]
+        stats.side_effect = [data, data, OSError()] + [data] * 11
+        with patch("builtins.print"):
+            self.assertIn(">—</text>", p.waka())
+        stats.side_effect = [data, data] + [OSError()] * 12
         with patch("builtins.print"):
             self.assertNotIn("12 个完整月", p.waka())
 
