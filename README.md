@@ -34,9 +34,9 @@
 ### 🚧 开源贡献
 - 过去的一年里，在Github上做了这些贡献
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@main/assets/snake-dark.svg?v=79ab8d3ac83c">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@main/assets/snake.svg?v=f408ca8a6b8c">
-    <img alt="github contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@main/assets/snake.svg?v=f408ca8a6b8c">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@181aeae939189bac302a45c8de590528f5ac33ea/assets/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@181aeae939189bac302a45c8de590528f5ac33ea/assets/snake.svg">
+    <img alt="github contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@181aeae939189bac302a45c8de590528f5ac33ea/assets/snake.svg">
   </picture>
 - 目前主要维护社团参加RoboMaster比赛雷达站的工程，如果能做到满意的效果会开源出来
 - 同时以学校的软工课设为引子，我决定为机器人队制作一个仓管系统，目前分为前端[Valet](https://github.com/Tianran-W/Valet)和后端[Butler](https://github.com/Tianran-W/Butler)分别进行开发
@@ -48,6 +48,6 @@
 
 ### 🕒 个人统计数据
 
-![GitHub 贡献趋势与仓库语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@main/assets/github.svg?v=9f7aadbe35e3)
+![GitHub 贡献趋势与仓库语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@181aeae939189bac302a45c8de590528f5ac33ea/assets/github.svg)
 
-![WakaTime 编程时长与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@main/assets/waka.svg?v=82b2a5f24371)
+![WakaTime 编程时长与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@181aeae939189bac302a45c8de590528f5ac33ea/assets/waka.svg)

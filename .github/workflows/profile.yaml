@@ -58,12 +58,14 @@ jobs:
           if [ "$SNAKE" = success ]; then
             cp dist/snake{,-dark}.svg assets/
           fi
-          python3 scripts/version_assets.py
-          git add -- README.md assets/{github,waka,snake,snake-dark}.svg
+          git add -- assets/{github,waka,snake,snake-dark}.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'docs(readme): :zap: 自动更新主页统计图和贪吃蛇动画'
+          python3 scripts/version_assets.py
+          git add -- README.md
+          git commit -m 'docs(readme): :memo: 同步主页图片版本'
           git -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
       - name: Report any stale assets
         if: steps.github_card.outcome != 'success' || steps.waka.outcome != 'success' || steps.validate.outcome != 'success'
