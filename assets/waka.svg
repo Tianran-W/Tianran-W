@@ -13,19 +13,19 @@
 <text x="536" y="68" font-size="14" class="sub" text-anchor="start">日均 · 30 天</text>
 <text x="536" y="99" font-size="26" font-weight="650" text-anchor="start">0.2 h</text>
 <text x="28" y="136" font-size="14" font-weight="650" text-anchor="start">每月编程时长 · 最近 12 个完整月</text>
-<text x="792" y="136" font-size="14" class="sub" text-anchor="end">峰值 122.5 h</text>
-<rect x="34.37" y="163.29" width="50.93" height="54.71" rx="2" fill="#5387e6"><title>100.0</title></rect>
-<rect x="98.03" y="153.43" width="50.93" height="64.57" rx="2" fill="#5387e6"><title>118.0</title></rect>
-<rect x="161.70" y="175.04" width="50.93" height="42.96" rx="2" fill="#5387e6"><title>78.5</title></rect>
-<rect x="225.37" y="179.26" width="50.93" height="38.74" rx="2" fill="#5387e6"><title>70.8</title></rect>
-<text x="314" y="206" font-size="12" class="sub" text-anchor="start">—</text>
-<text x="378" y="206" font-size="12" class="sub" text-anchor="start">—</text>
-<text x="442" y="206" font-size="12" class="sub" text-anchor="start">—</text>
-<text x="506" y="206" font-size="12" class="sub" text-anchor="start">—</text>
-<text x="569" y="206" font-size="12" class="sub" text-anchor="start">—</text>
-<text x="633" y="206" font-size="12" class="sub" text-anchor="start">—</text>
-<text x="696" y="206" font-size="12" class="sub" text-anchor="start">—</text>
-<rect x="734.70" y="151.00" width="50.93" height="67.00" rx="2" fill="#5387e6"><title>122.5</title></rect>
+<text x="792" y="136" font-size="14" class="sub" text-anchor="end">峰值 241.8 h</text>
+<rect x="34.37" y="190.30" width="50.93" height="27.70" rx="2" fill="#5387e6"><title>100.0</title></rect>
+<rect x="98.03" y="185.30" width="50.93" height="32.70" rx="2" fill="#5387e6"><title>118.0</title></rect>
+<rect x="161.70" y="196.25" width="50.93" height="21.75" rx="2" fill="#5387e6"><title>78.5</title></rect>
+<rect x="225.37" y="198.38" width="50.93" height="19.62" rx="2" fill="#5387e6"><title>70.8</title></rect>
+<rect x="289.03" y="172.59" width="50.93" height="45.41" rx="2" fill="#5387e6"><title>163.9</title></rect>
+<rect x="352.70" y="168.08" width="50.93" height="49.92" rx="2" fill="#5387e6"><title>180.2</title></rect>
+<rect x="416.37" y="175.55" width="50.93" height="42.45" rx="2" fill="#5387e6"><title>153.2</title></rect>
+<rect x="480.03" y="170.63" width="50.93" height="47.37" rx="2" fill="#5387e6"><title>171.0</title></rect>
+<rect x="543.70" y="151.00" width="50.93" height="67.00" rx="2" fill="#5387e6"><title>241.8</title></rect>
+<rect x="607.37" y="174.07" width="50.93" height="43.93" rx="2" fill="#5387e6"><title>158.6</title></rect>
+<rect x="671.03" y="171.51" width="50.93" height="46.49" rx="2" fill="#5387e6"><title>167.8</title></rect>
+<rect x="734.70" y="184.07" width="50.93" height="33.93" rx="2" fill="#5387e6"><title>122.5</title></rect>
 <path class="line" d="M28 219H792"/>
 <text x="28" y="239" font-size="12" class="sub" text-anchor="start">2025-12</text>
 <text x="792" y="239" font-size="12" class="sub" text-anchor="end">2026-11</text>
@@ -44,8 +44,8 @@
 <text x="422" y="325" font-size="12" class="sub" text-anchor="start">Go 2.0%</text>
 <rect x="791.55" y="288" width="0.29" height="10" fill="#d16b80"/>
 <circle cx="540" cy="321" r="4" fill="#d16b80"/>
-<text x="549" y="325" font-size="12" class="sub" text-anchor="start">JSON with… 0.0%</text>
+<text x="549" y="325" font-size="12" class="sub" text-anchor="start">JSON with… &lt;0.1%</text>
 <rect x="791.83" y="288" width="0.17" height="10" fill="#8895a6"/>
 <circle cx="667" cy="321" r="4" fill="#8895a6"/>
-<text x="676" y="325" font-size="12" class="sub" text-anchor="start">其余 0.0%</text>
+<text x="676" y="325" font-size="12" class="sub" text-anchor="start">其余 &lt;0.1%</text>
 </svg>

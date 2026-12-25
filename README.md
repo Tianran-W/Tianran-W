@@ -48,6 +48,6 @@
 
 ### 🕒 个人统计数据
 
-![GitHub 贡献趋势与仓库语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@main/assets/github.svg?v=e2c2cf78ffdc)
+![GitHub 贡献趋势与仓库语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@main/assets/github.svg?v=9f7aadbe35e3)
 
-![WakaTime 编程时长与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@main/assets/waka.svg?v=482ea4da1215)
+![WakaTime 编程时长与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@main/assets/waka.svg?v=82b2a5f24371)
