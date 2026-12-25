@@ -34,9 +34,9 @@
 ### 🚧 开源贡献
 - 过去的一年里，在Github上做了这些贡献
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@665c9e2df7d2277f7483dc16addd1ee55441bdf5/assets/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@665c9e2df7d2277f7483dc16addd1ee55441bdf5/assets/snake.svg">
-    <img alt="github contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@665c9e2df7d2277f7483dc16addd1ee55441bdf5/assets/snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@f37f67299cd99137fc58720baadd3db94f70694b/assets/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@f37f67299cd99137fc58720baadd3db94f70694b/assets/snake.svg">
+    <img alt="github contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@f37f67299cd99137fc58720baadd3db94f70694b/assets/snake.svg">
   </picture>
 - 目前主要维护社团参加RoboMaster比赛雷达站的工程，如果能做到满意的效果会开源出来
 - 同时以学校的软工课设为引子，我决定为机器人队制作一个仓管系统，目前分为前端[Valet](https://github.com/Tianran-W/Valet)和后端[Butler](https://github.com/Tianran-W/Butler)分别进行开发
@@ -48,8 +48,8 @@
 
 ### 🕒 个人统计数据
 
-![GitHub 贡献趋势与仓库语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@665c9e2df7d2277f7483dc16addd1ee55441bdf5/assets/github.svg)
+![GitHub 贡献趋势与仓库语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@f37f67299cd99137fc58720baadd3db94f70694b/assets/github.svg)
 
-![个人代码变更与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@665c9e2df7d2277f7483dc16addd1ee55441bdf5/assets/contributions.svg)
+![个人代码变更与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@f37f67299cd99137fc58720baadd3db94f70694b/assets/contributions.svg)
 
-![WakaTime 编程时长与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@665c9e2df7d2277f7483dc16addd1ee55441bdf5/assets/waka.svg)
+![WakaTime 编程时长与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@f37f67299cd99137fc58720baadd3db94f70694b/assets/waka.svg)
