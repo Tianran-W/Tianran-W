@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="350" viewBox="0 0 820 350" role="img">
+<title>Code Contributions · 2025-12-25 — 2026-12-25</title>
+<style>text{font-family:system-ui,sans-serif;fill:#1f303f;font-variant-numeric:tabular-nums}
+.sub{fill:#58697b}.panel{fill:#fff;stroke:#d7dfe6}.line{stroke:#e3e8ed}
+@media(prefers-color-scheme:dark){text{fill:#e6edf3}.sub{fill:#a2afbf}.panel{fill:#0d1117;stroke:#30363d}.line{stroke:#30363d}}</style>
+<rect class="panel" x="1" y="1" rx="15" width="818" height="348"/>
+<text x="28" y="36" font-size="21" font-weight="650" text-anchor="start">Code Contributions</text>
+<text x="792" y="35" font-size="14" class="sub" text-anchor="end">2025-12-25 — 2026-12-25</text>
+<text x="28" y="68" font-size="14" class="sub" text-anchor="start">有效提交</text>
+<text x="28" y="99" font-size="26" font-weight="650" text-anchor="start">2,537</text>
+<text x="219" y="68" font-size="14" class="sub" text-anchor="start">参与项目</text>
+<text x="219" y="99" font-size="26" font-weight="650" text-anchor="start">29</text>
+<text x="410" y="68" font-size="14" class="sub" text-anchor="start">新增行</text>
+<text x="410" y="99" font-size="26" font-weight="650" text-anchor="start">1,370,910</text>
+<text x="601" y="68" font-size="14" class="sub" text-anchor="start">删除行</text>
+<text x="601" y="99" font-size="26" font-weight="650" text-anchor="start">684,882</text>
+<text x="28" y="136" font-size="14" font-weight="650" text-anchor="start">每周代码变更 · 新增与删除合计</text>
+<text x="792" y="136" font-size="14" class="sub" text-anchor="end">峰值 294,787 行</text>
+<rect x="29.44" y="216.09" width="11.53" height="1.91" rx="2" fill="#5387e6"><title>8,419.0</title></rect>
+<rect x="43.86" y="216.59" width="11.53" height="1.41" rx="2" fill="#5387e6"><title>6,183.0</title></rect>
+<rect x="58.27" y="202.56" width="11.53" height="15.44" rx="2" fill="#5387e6"><title>67,955.0</title></rect>
+<rect x="72.69" y="213.38" width="11.53" height="4.62" rx="2" fill="#5387e6"><title>20,320.0</title></rect>
+<rect x="87.10" y="216.56" width="11.53" height="1.44" rx="2" fill="#5387e6"><title>6,327.0</title></rect>
+<rect x="101.52" y="217.84" width="11.53" height="0.16" rx="2" fill="#5387e6"><title>687.0</title></rect>
+<rect x="115.93" y="206.93" width="11.53" height="11.07" rx="2" fill="#5387e6"><title>48,691.0</title></rect>
+<rect x="130.35" y="217.61" width="11.53" height="0.39" rx="2" fill="#5387e6"><title>1,699.0</title></rect>
+<rect x="144.76" y="218.00" width="11.53" height="0.00" rx="2" fill="#5387e6"><title>0.0</title></rect>
+<rect x="159.18" y="217.05" width="11.53" height="0.95" rx="2" fill="#5387e6"><title>4,193.0</title></rect>
+<rect x="173.59" y="217.08" width="11.53" height="0.92" rx="2" fill="#5387e6"><title>4,035.0</title></rect>
+<rect x="188.01" y="214.42" width="11.53" height="3.58" rx="2" fill="#5387e6"><title>15,754.0</title></rect>
+<rect x="202.42" y="215.53" width="11.53" height="2.47" rx="2" fill="#5387e6"><title>10,871.0</title></rect>
+<rect x="216.84" y="209.85" width="11.53" height="8.15" rx="2" fill="#5387e6"><title>35,843.0</title></rect>
+<rect x="231.25" y="212.69" width="11.53" height="5.31" rx="2" fill="#5387e6"><title>23,381.0</title></rect>
+<rect x="245.67" y="214.31" width="11.53" height="3.69" rx="2" fill="#5387e6"><title>16,224.0</title></rect>
+<rect x="260.08" y="200.65" width="11.53" height="17.35" rx="2" fill="#5387e6"><title>76,335.0</title></rect>
+<rect x="274.50" y="214.78" width="11.53" height="3.22" rx="2" fill="#5387e6"><title>14,185.0</title></rect>
+<rect x="288.91" y="205.41" width="11.53" height="12.59" rx="2" fill="#5387e6"><title>55,409.0</title></rect>
+<rect x="303.33" y="207.80" width="11.53" height="10.20" rx="2" fill="#5387e6"><title>44,864.0</title></rect>
+<rect x="317.74" y="210.72" width="11.53" height="7.28" rx="2" fill="#5387e6"><title>32,035.0</title></rect>
+<rect x="332.16" y="211.30" width="11.53" height="6.70" rx="2" fill="#5387e6"><title>29,461.0</title></rect>
+<rect x="346.57" y="210.46" width="11.53" height="7.54" rx="2" fill="#5387e6"><title>33,179.0</title></rect>
+<rect x="360.99" y="207.79" width="11.53" height="10.21" rx="2" fill="#5387e6"><title>44,942.0</title></rect>
+<rect x="375.40" y="211.96" width="11.53" height="6.04" rx="2" fill="#5387e6"><title>26,560.0</title></rect>
+<rect x="389.82" y="212.21" width="11.53" height="5.79" rx="2" fill="#5387e6"><title>25,480.0</title></rect>
+<rect x="404.23" y="213.76" width="11.53" height="4.24" rx="2" fill="#5387e6"><title>18,661.0</title></rect>
+<rect x="418.65" y="215.24" width="11.53" height="2.76" rx="2" fill="#5387e6"><title>12,151.0</title></rect>
+<rect x="433.06" y="212.90" width="11.53" height="5.10" rx="2" fill="#5387e6"><title>22,426.0</title></rect>
+<rect x="447.48" y="213.88" width="11.53" height="4.12" rx="2" fill="#5387e6"><title>18,120.0</title></rect>
+<rect x="461.89" y="211.55" width="11.53" height="6.45" rx="2" fill="#5387e6"><title>28,362.0</title></rect>
+<rect x="476.31" y="211.56" width="11.53" height="6.44" rx="2" fill="#5387e6"><title>28,327.0</title></rect>
+<rect x="490.72" y="203.96" width="11.53" height="14.04" rx="2" fill="#5387e6"><title>61,779.0</title></rect>
+<rect x="505.14" y="203.18" width="11.53" height="14.82" rx="2" fill="#5387e6"><title>65,223.0</title></rect>
+<rect x="519.55" y="210.03" width="11.53" height="7.97" rx="2" fill="#5387e6"><title>35,078.0</title></rect>
+<rect x="533.97" y="205.11" width="11.53" height="12.89" rx="2" fill="#5387e6"><title>56,693.0</title></rect>
+<rect x="548.38" y="212.61" width="11.53" height="5.39" rx="2" fill="#5387e6"><title>23,726.0</title></rect>
+<rect x="562.80" y="210.31" width="11.53" height="7.69" rx="2" fill="#5387e6"><title>33,845.0</title></rect>
+<rect x="577.22" y="206.65" width="11.53" height="11.35" rx="2" fill="#5387e6"><title>49,925.0</title></rect>
+<rect x="591.63" y="210.18" width="11.53" height="7.82" rx="2" fill="#5387e6"><title>34,403.0</title></rect>
+<rect x="606.05" y="214.49" width="11.53" height="3.51" rx="2" fill="#5387e6"><title>15,436.0</title></rect>
+<rect x="620.46" y="189.36" width="11.53" height="28.64" rx="2" fill="#5387e6"><title>125,994.0</title></rect>
+<rect x="634.88" y="196.79" width="11.53" height="21.21" rx="2" fill="#5387e6"><title>93,338.0</title></rect>
+<rect x="649.29" y="208.62" width="11.53" height="9.38" rx="2" fill="#5387e6"><title>41,291.0</title></rect>
+<rect x="663.71" y="192.95" width="11.53" height="25.05" rx="2" fill="#5387e6"><title>110,228.0</title></rect>
+<rect x="678.12" y="189.24" width="11.53" height="28.76" rx="2" fill="#5387e6"><title>126,552.0</title></rect>
+<rect x="692.54" y="151.00" width="11.53" height="67.00" rx="2" fill="#5387e6"><title>294,787.0</title></rect>
+<rect x="706.95" y="204.71" width="11.53" height="13.29" rx="2" fill="#5387e6"><title>58,487.0</title></rect>
+<rect x="721.37" y="215.07" width="11.53" height="2.93" rx="2" fill="#5387e6"><title>12,873.0</title></rect>
+<rect x="735.78" y="215.74" width="11.53" height="2.26" rx="2" fill="#5387e6"><title>9,964.0</title></rect>
+<rect x="750.20" y="214.85" width="11.53" height="3.15" rx="2" fill="#5387e6"><title>13,881.0</title></rect>
+<rect x="764.61" y="217.09" width="11.53" height="0.91" rx="2" fill="#5387e6"><title>4,015.0</title></rect>
+<rect x="779.03" y="216.36" width="11.53" height="1.64" rx="2" fill="#5387e6"><title>7,195.0</title></rect>
+<path class="line" d="M28 219H792"/>
+<text x="28" y="239" font-size="12" class="sub" text-anchor="start">2025-12-25</text>
+<text x="792" y="239" font-size="12" class="sub" text-anchor="end">2026-12-25</text>
+<text x="28" y="274" font-size="14" font-weight="650" text-anchor="start">语言占比 · 个人及组织授权范围，按本人提交的代码变更行数计</text>
+<rect x="28.00" y="288" width="394.69" height="10" fill="#168a85"/>
+<circle cx="32" cy="321" r="4" fill="#168a85"/>
+<text x="41" y="325" font-size="12" class="sub" text-anchor="start">Go 51.7%</text>
+<rect x="422.69" y="288" width="83.97" height="10" fill="#5387e6"/>
+<circle cx="159" cy="321" r="4" fill="#5387e6"/>
+<text x="168" y="325" font-size="12" class="sub" text-anchor="start">Dart 11.0%</text>
+<rect x="506.66" y="288" width="74.72" height="10" fill="#a078cf"/>
+<circle cx="286" cy="321" r="4" fill="#a078cf"/>
+<text x="295" y="325" font-size="12" class="sub" text-anchor="start">Python 9.8%</text>
+<rect x="581.37" y="288" width="66.48" height="10" fill="#d98b36"/>
+<circle cx="413" cy="321" r="4" fill="#d98b36"/>
+<text x="422" y="325" font-size="12" class="sub" text-anchor="start">TypeScript 8.7%</text>
+<rect x="647.86" y="288" width="38.61" height="10" fill="#d16b80"/>
+<circle cx="540" cy="321" r="4" fill="#d16b80"/>
+<text x="549" y="325" font-size="12" class="sub" text-anchor="start">Rust 5.1%</text>
+<rect x="686.47" y="288" width="105.53" height="10" fill="#8895a6"/>
+<circle cx="667" cy="321" r="4" fill="#8895a6"/>
+<text x="676" y="325" font-size="12" class="sub" text-anchor="start">其余 13.8%</text>
+</svg>
