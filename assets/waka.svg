@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img">
-<title>WakaTime · 统计截至 2026-12-24</title>
+<title>WakaTime · 统计截至 2026-12-25</title>
 <desc>每月编程时长 · 最近 12 个完整月。语言占比 · 最近 30 天，按记录时长计，排除 Other</desc>
 <style>text{font-family:system-ui,sans-serif;fill:#1f303f;font-variant-numeric:tabular-nums}
 .accent{fill:#185fc4}.gain{fill:#087954}.loss{fill:#c64543}
@@ -7,13 +7,13 @@
 @media(prefers-color-scheme:dark){text{fill:#e6edf3}.accent{fill:#79b3ff}.gain{fill:#58d7a7}.loss{fill:#ff8f87}.sub{fill:#a2afbf}.panel{fill:#0d1117;stroke:#30363d}.line{stroke:#30363d}}</style>
 <rect class="panel" x="1" y="1" rx="15" width="818" height="298"/>
 <text x="28" y="34" font-size="20" font-weight="700" class="main" text-anchor="start">WakaTime</text>
-<text x="792" y="33" font-size="13" font-weight="400" class="sub" text-anchor="end">统计截至 2026-12-24</text>
+<text x="792" y="33" font-size="13" font-weight="400" class="sub" text-anchor="end">统计截至 2026-12-25</text>
 <text x="28" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">累计时长</text>
 <text x="28" y="98" font-size="30" font-weight="700" class="accent" text-anchor="start">2,576.4 h</text>
 <text x="282" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">近 30 天</text>
-<text x="282" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">4.7 h</text>
+<text x="282" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">3.2 h</text>
 <text x="536" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">日均 · 30 天</text>
-<text x="536" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">0.2 h</text>
+<text x="536" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">0.1 h</text>
 <rect x="34.37" y="170.19" width="50.93" height="24.81" rx="2" fill="#5387e6"><title>100.0 h</title></rect>
 <rect x="98.03" y="165.72" width="50.93" height="29.28" rx="2" fill="#5387e6"><title>118.0 h</title></rect>
 <rect x="161.70" y="175.52" width="50.93" height="19.48" rx="2" fill="#5387e6"><title>78.5 h</title></rect>
@@ -40,22 +40,16 @@
 <text x="633" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">9月</text>
 <text x="696" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">10月</text>
 <text x="760" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">11月</text>
-<rect x="28.00" y="238" width="449.13" height="10" fill="#168a85"/>
+<rect x="28.00" y="238" width="316.66" height="10" fill="#168a85"/>
 <circle cx="32" cy="271" r="4" fill="#168a85"/>
-<text x="41" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Markdown 58.8%</text>
-<rect x="477.13" y="238" width="220.81" height="10" fill="#5387e6"/>
-<circle cx="159" cy="271" r="4" fill="#5387e6"/>
-<text x="168" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Bash 28.9%</text>
-<rect x="697.94" y="238" width="78.67" height="10" fill="#a078cf"/>
-<circle cx="286" cy="271" r="4" fill="#a078cf"/>
-<text x="295" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">YAML 10.3%</text>
-<rect x="776.61" y="238" width="14.93" height="10" fill="#d98b36"/>
-<circle cx="413" cy="271" r="4" fill="#d98b36"/>
-<text x="422" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Go 2.0%</text>
-<rect x="791.55" y="238" width="0.29" height="10" fill="#d16b80"/>
-<circle cx="540" cy="271" r="4" fill="#d16b80"/>
-<text x="549" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">JSONC &lt;0.1%</text>
-<rect x="791.83" y="238" width="0.17" height="10" fill="#8895a6"/>
-<circle cx="667" cy="271" r="4" fill="#8895a6"/>
-<text x="676" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">其余 &lt;0.1%</text>
+<text x="41" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Bash 41.4%</text>
+<rect x="344.66" y="238" width="313.11" height="10" fill="#5387e6"/>
+<circle cx="223" cy="271" r="4" fill="#5387e6"/>
+<text x="232" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Markdown 41.0%</text>
+<rect x="657.77" y="238" width="112.82" height="10" fill="#a078cf"/>
+<circle cx="414" cy="271" r="4" fill="#a078cf"/>
+<text x="423" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">YAML 14.8%</text>
+<rect x="770.59" y="238" width="21.41" height="10" fill="#d98b36"/>
+<circle cx="605" cy="271" r="4" fill="#d98b36"/>
+<text x="614" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Go 2.8%</text>
 </svg>
