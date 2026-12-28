@@ -28,15 +28,15 @@
 
 ### 🚧 开源贡献
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@7ab381083c6ca6669c0aff08b4f5aaf8e92fc0f8/assets/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@7ab381083c6ca6669c0aff08b4f5aaf8e92fc0f8/assets/snake.svg">
-    <img alt="github contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@7ab381083c6ca6669c0aff08b4f5aaf8e92fc0f8/assets/snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@0654839d12142234434ffc6056233ffab16380b9/assets/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@0654839d12142234434ffc6056233ffab16380b9/assets/snake.svg">
+    <img alt="github contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@0654839d12142234434ffc6056233ffab16380b9/assets/snake.svg">
   </picture>
 
 ### 🕒 个人统计数据
 
-![GitHub 贡献趋势与仓库语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@7ab381083c6ca6669c0aff08b4f5aaf8e92fc0f8/assets/github.svg)
+![GitHub 贡献趋势与仓库语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@0654839d12142234434ffc6056233ffab16380b9/assets/github.svg)
 
-![个人代码变更与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@7ab381083c6ca6669c0aff08b4f5aaf8e92fc0f8/assets/contributions.svg)
+![个人代码变更与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@0654839d12142234434ffc6056233ffab16380b9/assets/contributions.svg)
 
-![WakaTime 编程时长与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@7ab381083c6ca6669c0aff08b4f5aaf8e92fc0f8/assets/waka.svg)
+![WakaTime 编程时长与语言分布](https://cdn.jsdelivr.net/gh/Tianran-W/Tianran-W@0654839d12142234434ffc6056233ffab16380b9/assets/waka.svg)
