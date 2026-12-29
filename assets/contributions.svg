@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img">
-<title>Code Contributions · 2025-12-28 — 2026-12-28</title>
+<title>Code Contributions · 2025-12-29 — 2026-12-29</title>
 <desc>每周代码变更 · 新增与删除合计。语言占比 · 个人及组织授权范围，按本人提交的代码变更行数计</desc>
 <style>text{font-family:system-ui,sans-serif;fill:#1f303f;font-variant-numeric:tabular-nums}
 .accent{fill:#185fc4}.gain{fill:#087954}.loss{fill:#c64543}
@@ -7,7 +7,7 @@
 @media(prefers-color-scheme:dark){text{fill:#e6edf3}.accent{fill:#79b3ff}.gain{fill:#58d7a7}.loss{fill:#ff8f87}.sub{fill:#a2afbf}.panel{fill:#0d1117;stroke:#30363d}.line{stroke:#30363d}}</style>
 <rect class="panel" x="1" y="1" rx="15" width="818" height="298"/>
 <text x="28" y="34" font-size="20" font-weight="700" class="main" text-anchor="start">Code Contributions</text>
-<text x="792" y="33" font-size="13" font-weight="400" class="sub" text-anchor="end">2025-12-28 — 2026-12-28</text>
+<text x="792" y="33" font-size="13" font-weight="400" class="sub" text-anchor="end">2025-12-29 — 2026-12-29</text>
 <text x="28" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">有效提交</text>
 <text x="28" y="98" font-size="30" font-weight="700" class="accent" text-anchor="start">2,522</text>
 <text x="219" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">参与项目</text>
@@ -16,66 +16,66 @@
 <text x="410" y="98" font-size="30" font-weight="700" class="gain" text-anchor="start">1,364,893</text>
 <text x="601" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">删除行</text>
 <text x="601" y="98" font-size="30" font-weight="700" class="loss" text-anchor="start">682,096</text>
-<rect x="29.44" y="194.77" width="11.53" height="0.23" rx="2" fill="#5387e6"><title>1,042 行</title></rect>
-<rect x="43.86" y="187.43" width="11.53" height="7.57" rx="2" fill="#5387e6"><title>34,949 行</title></rect>
-<rect x="58.27" y="185.75" width="11.53" height="9.25" rx="2" fill="#5387e6"><title>42,701 行</title></rect>
-<rect x="72.69" y="191.67" width="11.53" height="3.33" rx="2" fill="#5387e6"><title>15,382 行</title></rect>
-<rect x="87.10" y="193.61" width="11.53" height="1.39" rx="2" fill="#5387e6"><title>6,428 行</title></rect>
-<rect x="101.52" y="187.50" width="11.53" height="7.50" rx="2" fill="#5387e6"><title>34,639 行</title></rect>
-<rect x="115.93" y="191.52" width="11.53" height="3.48" rx="2" fill="#5387e6"><title>16,053 行</title></rect>
-<rect x="130.35" y="194.94" width="11.53" height="0.06" rx="2" fill="#5387e6"><title>284 行</title></rect>
-<rect x="144.76" y="195.00" width="11.53" height="0.00" rx="2" fill="#5387e6"><title>23 行</title></rect>
-<rect x="159.18" y="193.69" width="11.53" height="1.31" rx="2" fill="#5387e6"><title>6,065 行</title></rect>
-<rect x="173.59" y="194.54" width="11.53" height="0.46" rx="2" fill="#5387e6"><title>2,140 行</title></rect>
-<rect x="188.01" y="191.34" width="11.53" height="3.66" rx="2" fill="#5387e6"><title>16,886 行</title></rect>
-<rect x="202.42" y="191.91" width="11.53" height="3.09" rx="2" fill="#5387e6"><title>14,252 行</title></rect>
-<rect x="216.84" y="185.27" width="11.53" height="9.73" rx="2" fill="#5387e6"><title>44,945 行</title></rect>
-<rect x="231.25" y="192.50" width="11.53" height="2.50" rx="2" fill="#5387e6"><title>11,523 行</title></rect>
-<rect x="245.67" y="176.29" width="11.53" height="18.71" rx="2" fill="#5387e6"><title>86,398 行</title></rect>
-<rect x="260.08" y="192.29" width="11.53" height="2.71" rx="2" fill="#5387e6"><title>12,532 行</title></rect>
-<rect x="274.50" y="183.98" width="11.53" height="11.02" rx="2" fill="#5387e6"><title>50,892 行</title></rect>
-<rect x="288.91" y="184.18" width="11.53" height="10.82" rx="2" fill="#5387e6"><title>49,986 行</title></rect>
-<rect x="303.33" y="193.07" width="11.53" height="1.93" rx="2" fill="#5387e6"><title>8,934 行</title></rect>
-<rect x="317.74" y="185.74" width="11.53" height="9.26" rx="2" fill="#5387e6"><title>42,747 行</title></rect>
-<rect x="332.16" y="189.13" width="11.53" height="5.87" rx="2" fill="#5387e6"><title>27,107 行</title></rect>
-<rect x="346.57" y="188.22" width="11.53" height="6.78" rx="2" fill="#5387e6"><title>31,294 行</title></rect>
-<rect x="360.99" y="185.88" width="11.53" height="9.12" rx="2" fill="#5387e6"><title>42,127 行</title></rect>
-<rect x="375.40" y="190.36" width="11.53" height="4.64" rx="2" fill="#5387e6"><title>21,428 行</title></rect>
-<rect x="389.82" y="189.37" width="11.53" height="5.63" rx="2" fill="#5387e6"><title>25,982 行</title></rect>
-<rect x="404.23" y="190.84" width="11.53" height="4.16" rx="2" fill="#5387e6"><title>19,208 行</title></rect>
-<rect x="418.65" y="190.35" width="11.53" height="4.65" rx="2" fill="#5387e6"><title>21,486 行</title></rect>
-<rect x="433.06" y="191.93" width="11.53" height="3.07" rx="2" fill="#5387e6"><title>14,162 行</title></rect>
-<rect x="447.48" y="189.05" width="11.53" height="5.95" rx="2" fill="#5387e6"><title>27,458 行</title></rect>
-<rect x="461.89" y="191.77" width="11.53" height="3.23" rx="2" fill="#5387e6"><title>14,896 行</title></rect>
-<rect x="476.31" y="187.65" width="11.53" height="7.35" rx="2" fill="#5387e6"><title>33,928 行</title></rect>
-<rect x="490.72" y="178.29" width="11.53" height="16.71" rx="2" fill="#5387e6"><title>77,189 行</title></rect>
-<rect x="505.14" y="183.92" width="11.53" height="11.08" rx="2" fill="#5387e6"><title>51,171 行</title></rect>
-<rect x="519.55" y="186.66" width="11.53" height="8.34" rx="2" fill="#5387e6"><title>38,505 行</title></rect>
-<rect x="533.97" y="180.93" width="11.53" height="14.07" rx="2" fill="#5387e6"><title>64,996 行</title></rect>
-<rect x="548.38" y="193.26" width="11.53" height="1.74" rx="2" fill="#5387e6"><title>8,058 行</title></rect>
-<rect x="562.80" y="183.33" width="11.53" height="11.67" rx="2" fill="#5387e6"><title>53,911 行</title></rect>
-<rect x="577.22" y="185.68" width="11.53" height="9.32" rx="2" fill="#5387e6"><title>43,024 行</title></rect>
-<rect x="591.63" y="190.03" width="11.53" height="4.97" rx="2" fill="#5387e6"><title>22,953 行</title></rect>
-<rect x="606.05" y="174.52" width="11.53" height="20.48" rx="2" fill="#5387e6"><title>94,595 行</title></rect>
-<rect x="620.46" y="182.28" width="11.53" height="12.72" rx="2" fill="#5387e6"><title>58,736 行</title></rect>
-<rect x="634.88" y="177.99" width="11.53" height="17.01" rx="2" fill="#5387e6"><title>78,575 行</title></rect>
-<rect x="649.29" y="179.46" width="11.53" height="15.54" rx="2" fill="#5387e6"><title>71,768 行</title></rect>
-<rect x="663.71" y="165.67" width="11.53" height="29.33" rx="2" fill="#5387e6"><title>135,468 行</title></rect>
-<rect x="678.12" y="171.24" width="11.53" height="23.76" rx="2" fill="#5387e6"><title>109,708 行</title></rect>
-<rect x="692.54" y="135.00" width="11.53" height="60.00" rx="2" fill="#5387e6"><title>277,096 行</title></rect>
-<text x="698" y="126" font-size="14" font-weight="700" class="accent" text-anchor="middle">277,096 行</text>
-<rect x="706.95" y="185.49" width="11.53" height="9.51" rx="2" fill="#5387e6"><title>43,941 行</title></rect>
-<rect x="721.37" y="192.47" width="11.53" height="2.53" rx="2" fill="#5387e6"><title>11,692 行</title></rect>
-<rect x="735.78" y="193.20" width="11.53" height="1.80" rx="2" fill="#5387e6"><title>8,316 行</title></rect>
-<rect x="750.20" y="193.22" width="11.53" height="1.78" rx="2" fill="#5387e6"><title>8,200 行</title></rect>
-<rect x="764.61" y="194.13" width="11.53" height="0.87" rx="2" fill="#5387e6"><title>4,015 行</title></rect>
-<rect x="779.03" y="193.44" width="11.53" height="1.56" rx="2" fill="#5387e6"><title>7,195 行</title></rect>
+<rect x="29.44" y="194.04" width="11.53" height="0.96" rx="2" fill="#5387e6"><title>3,804 行</title></rect>
+<rect x="43.86" y="186.21" width="11.53" height="8.79" rx="2" fill="#5387e6"><title>34,812 行</title></rect>
+<rect x="58.27" y="184.48" width="11.53" height="10.52" rx="2" fill="#5387e6"><title>41,653 行</title></rect>
+<rect x="72.69" y="190.91" width="11.53" height="4.09" rx="2" fill="#5387e6"><title>16,187 行</title></rect>
+<rect x="87.10" y="193.98" width="11.53" height="1.02" rx="2" fill="#5387e6"><title>4,046 行</title></rect>
+<rect x="101.52" y="185.93" width="11.53" height="9.07" rx="2" fill="#5387e6"><title>35,931 行</title></rect>
+<rect x="115.93" y="191.27" width="11.53" height="3.73" rx="2" fill="#5387e6"><title>14,761 行</title></rect>
+<rect x="130.35" y="194.93" width="11.53" height="0.07" rx="2" fill="#5387e6"><title>284 行</title></rect>
+<rect x="144.76" y="194.99" width="11.53" height="0.01" rx="2" fill="#5387e6"><title>23 行</title></rect>
+<rect x="159.18" y="193.47" width="11.53" height="1.53" rx="2" fill="#5387e6"><title>6,065 行</title></rect>
+<rect x="173.59" y="193.46" width="11.53" height="1.54" rx="2" fill="#5387e6"><title>6,088 行</title></rect>
+<rect x="188.01" y="190.55" width="11.53" height="4.45" rx="2" fill="#5387e6"><title>17,638 行</title></rect>
+<rect x="202.42" y="191.85" width="11.53" height="3.15" rx="2" fill="#5387e6"><title>12,463 行</title></rect>
+<rect x="216.84" y="182.96" width="11.53" height="12.04" rx="2" fill="#5387e6"><title>47,683 行</title></rect>
+<rect x="231.25" y="192.60" width="11.53" height="2.40" rx="2" fill="#5387e6"><title>9,518 行</title></rect>
+<rect x="245.67" y="173.79" width="11.53" height="21.21" rx="2" fill="#5387e6"><title>84,020 行</title></rect>
+<rect x="260.08" y="191.77" width="11.53" height="3.23" rx="2" fill="#5387e6"><title>12,808 行</title></rect>
+<rect x="274.50" y="182.22" width="11.53" height="12.78" rx="2" fill="#5387e6"><title>50,602 行</title></rect>
+<rect x="288.91" y="182.62" width="11.53" height="12.38" rx="2" fill="#5387e6"><title>49,035 行</title></rect>
+<rect x="303.33" y="190.32" width="11.53" height="4.68" rx="2" fill="#5387e6"><title>18,524 行</title></rect>
+<rect x="317.74" y="184.95" width="11.53" height="10.05" rx="2" fill="#5387e6"><title>39,802 行</title></rect>
+<rect x="332.16" y="189.35" width="11.53" height="5.65" rx="2" fill="#5387e6"><title>22,394 行</title></rect>
+<rect x="346.57" y="182.68" width="11.53" height="12.32" rx="2" fill="#5387e6"><title>48,787 行</title></rect>
+<rect x="360.99" y="187.45" width="11.53" height="7.55" rx="2" fill="#5387e6"><title>29,915 行</title></rect>
+<rect x="375.40" y="190.86" width="11.53" height="4.14" rx="2" fill="#5387e6"><title>16,377 行</title></rect>
+<rect x="389.82" y="188.39" width="11.53" height="6.61" rx="2" fill="#5387e6"><title>26,192 行</title></rect>
+<rect x="404.23" y="190.18" width="11.53" height="4.82" rx="2" fill="#5387e6"><title>19,088 行</title></rect>
+<rect x="418.65" y="189.06" width="11.53" height="5.94" rx="2" fill="#5387e6"><title>23,522 行</title></rect>
+<rect x="433.06" y="191.71" width="11.53" height="3.29" rx="2" fill="#5387e6"><title>13,047 行</title></rect>
+<rect x="447.48" y="187.80" width="11.53" height="7.20" rx="2" fill="#5387e6"><title>28,519 行</title></rect>
+<rect x="461.89" y="190.93" width="11.53" height="4.07" rx="2" fill="#5387e6"><title>16,118 行</title></rect>
+<rect x="476.31" y="182.14" width="11.53" height="12.86" rx="2" fill="#5387e6"><title>50,939 行</title></rect>
+<rect x="490.72" y="177.95" width="11.53" height="17.05" rx="2" fill="#5387e6"><title>67,544 行</title></rect>
+<rect x="505.14" y="183.23" width="11.53" height="11.77" rx="2" fill="#5387e6"><title>46,597 行</title></rect>
+<rect x="519.55" y="182.47" width="11.53" height="12.53" rx="2" fill="#5387e6"><title>49,639 行</title></rect>
+<rect x="533.97" y="182.34" width="11.53" height="12.66" rx="2" fill="#5387e6"><title>50,127 行</title></rect>
+<rect x="548.38" y="194.09" width="11.53" height="0.91" rx="2" fill="#5387e6"><title>3,605 行</title></rect>
+<rect x="562.80" y="179.65" width="11.53" height="15.35" rx="2" fill="#5387e6"><title>60,792 行</title></rect>
+<rect x="577.22" y="185.50" width="11.53" height="9.50" rx="2" fill="#5387e6"><title>37,609 行</title></rect>
+<rect x="591.63" y="188.07" width="11.53" height="6.93" rx="2" fill="#5387e6"><title>27,456 行</title></rect>
+<rect x="606.05" y="171.21" width="11.53" height="23.79" rx="2" fill="#5387e6"><title>94,239 行</title></rect>
+<rect x="620.46" y="176.38" width="11.53" height="18.62" rx="2" fill="#5387e6"><title>73,744 行</title></rect>
+<rect x="634.88" y="178.74" width="11.53" height="16.26" rx="2" fill="#5387e6"><title>64,389 行</title></rect>
+<rect x="649.29" y="177.51" width="11.53" height="17.49" rx="2" fill="#5387e6"><title>69,259 行</title></rect>
+<rect x="663.71" y="153.62" width="11.53" height="41.38" rx="2" fill="#5387e6"><title>163,893 行</title></rect>
+<rect x="678.12" y="164.18" width="11.53" height="30.82" rx="2" fill="#5387e6"><title>122,074 行</title></rect>
+<rect x="692.54" y="135.00" width="11.53" height="60.00" rx="2" fill="#5387e6"><title>237,628 行</title></rect>
+<text x="698" y="126" font-size="14" font-weight="700" class="accent" text-anchor="middle">237,628 行</text>
+<rect x="706.95" y="185.32" width="11.53" height="9.68" rx="2" fill="#5387e6"><title>38,331 行</title></rect>
+<rect x="721.37" y="191.92" width="11.53" height="3.08" rx="2" fill="#5387e6"><title>12,217 行</title></rect>
+<rect x="735.78" y="192.69" width="11.53" height="2.31" rx="2" fill="#5387e6"><title>9,161 行</title></rect>
+<rect x="750.20" y="193.25" width="11.53" height="1.75" rx="2" fill="#5387e6"><title>6,914 行</title></rect>
+<rect x="764.61" y="194.01" width="11.53" height="0.99" rx="2" fill="#5387e6"><title>3,931 行</title></rect>
+<rect x="779.03" y="193.18" width="11.53" height="1.82" rx="2" fill="#5387e6"><title>7,195 行</title></rect>
 <path class="line" d="M28 196H792"/>
-<text x="28" y="216" font-size="12" font-weight="400" class="sub" text-anchor="start">12/28</text>
-<text x="219" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">03/29</text>
-<text x="410" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">06/28</text>
-<text x="601" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">09/28</text>
-<text x="792" y="216" font-size="12" font-weight="400" class="sub" text-anchor="end">12/28</text>
+<text x="28" y="216" font-size="12" font-weight="400" class="sub" text-anchor="start">12/29</text>
+<text x="219" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">03/30</text>
+<text x="410" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">06/29</text>
+<text x="601" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">09/29</text>
+<text x="792" y="216" font-size="12" font-weight="400" class="sub" text-anchor="end">12/29</text>
 <rect x="28.00" y="238" width="394.51" height="10" fill="#168a85"/>
 <circle cx="32" cy="271" r="4" fill="#168a85"/>
 <text x="41" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Go 51.6%</text>
