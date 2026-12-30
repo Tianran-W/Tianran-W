@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img">
-<title>WakaTime · 统计截至 2026-12-27</title>
+<title>WakaTime · 统计截至 2026-12-28</title>
 <desc>每月编程时长 · 最近 12 个完整月。语言占比 · 最近 30 天，按记录时长计，排除 Other</desc>
 <style>text{font-family:system-ui,sans-serif;fill:#1f303f;font-variant-numeric:tabular-nums}
 .accent{fill:#185fc4}.gain{fill:#087954}.loss{fill:#c64543}
@@ -7,7 +7,7 @@
 @media(prefers-color-scheme:dark){text{fill:#e6edf3}.accent{fill:#79b3ff}.gain{fill:#58d7a7}.loss{fill:#ff8f87}.sub{fill:#a2afbf}.panel{fill:#0d1117;stroke:#30363d}.line{stroke:#30363d}}</style>
 <rect class="panel" x="1" y="1" rx="15" width="818" height="298"/>
 <text x="28" y="34" font-size="20" font-weight="700" class="main" text-anchor="start">WakaTime</text>
-<text x="792" y="33" font-size="13" font-weight="400" class="sub" text-anchor="end">统计截至 2026-12-27</text>
+<text x="792" y="33" font-size="13" font-weight="400" class="sub" text-anchor="end">统计截至 2026-12-28</text>
 <text x="28" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">累计时长</text>
 <text x="28" y="98" font-size="30" font-weight="700" class="accent" text-anchor="start">2,576.4 h</text>
 <text x="282" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">近 30 天</text>
