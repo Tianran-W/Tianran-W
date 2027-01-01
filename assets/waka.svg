@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img">
-<title>WakaTime · 统计截至 2026-12-29</title>
+<title>WakaTime · 统计截至 2026-12-30</title>
 <desc>每月编程时长 · 最近 12 个完整月。语言占比 · 最近 30 天，按记录时长计，排除 Other</desc>
 <style>text{font-family:system-ui,sans-serif;fill:#1f303f;font-variant-numeric:tabular-nums}
 .accent{fill:#185fc4}.gain{fill:#087954}.loss{fill:#c64543}
@@ -7,49 +7,43 @@
 @media(prefers-color-scheme:dark){text{fill:#e6edf3}.accent{fill:#79b3ff}.gain{fill:#58d7a7}.loss{fill:#ff8f87}.sub{fill:#a2afbf}.panel{fill:#0d1117;stroke:#30363d}.line{stroke:#30363d}}</style>
 <rect class="panel" x="1" y="1" rx="15" width="818" height="298"/>
 <text x="28" y="34" font-size="20" font-weight="700" class="main" text-anchor="start">WakaTime</text>
-<text x="792" y="33" font-size="13" font-weight="400" class="sub" text-anchor="end">统计截至 2026-12-29</text>
+<text x="792" y="33" font-size="13" font-weight="400" class="sub" text-anchor="end">统计截至 2026-12-30</text>
 <text x="28" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">累计时长</text>
 <text x="28" y="98" font-size="30" font-weight="700" class="accent" text-anchor="start">2,576.4 h</text>
 <text x="282" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">近 30 天</text>
-<text x="282" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">0.9 h</text>
+<text x="282" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">0.0 h</text>
 <text x="536" y="64" font-size="13" font-weight="400" class="sub" text-anchor="start">日均 · 30 天</text>
 <text x="536" y="98" font-size="30" font-weight="700" class="main" text-anchor="start">0.0 h</text>
-<rect x="34.37" y="170.19" width="50.93" height="24.81" rx="2" fill="#5387e6"><title>100.0 h</title></rect>
-<rect x="98.03" y="165.72" width="50.93" height="29.28" rx="2" fill="#5387e6"><title>118.0 h</title></rect>
-<rect x="161.70" y="175.52" width="50.93" height="19.48" rx="2" fill="#5387e6"><title>78.5 h</title></rect>
-<rect x="225.37" y="177.43" width="50.93" height="17.57" rx="2" fill="#5387e6"><title>70.8 h</title></rect>
-<rect x="289.03" y="154.33" width="50.93" height="40.67" rx="2" fill="#5387e6"><title>163.9 h</title></rect>
-<rect x="352.70" y="150.29" width="50.93" height="44.71" rx="2" fill="#5387e6"><title>180.2 h</title></rect>
-<rect x="416.37" y="156.99" width="50.93" height="38.01" rx="2" fill="#5387e6"><title>153.2 h</title></rect>
-<rect x="480.03" y="152.58" width="50.93" height="42.42" rx="2" fill="#5387e6"><title>171.0 h</title></rect>
-<rect x="543.70" y="135.00" width="50.93" height="60.00" rx="2" fill="#5387e6"><title>241.8 h</title></rect>
-<text x="569" y="126" font-size="14" font-weight="700" class="accent" text-anchor="middle">241.8 h</text>
-<rect x="607.37" y="155.66" width="50.93" height="39.34" rx="2" fill="#5387e6"><title>158.6 h</title></rect>
-<rect x="671.03" y="153.37" width="50.93" height="41.63" rx="2" fill="#5387e6"><title>167.8 h</title></rect>
-<rect x="734.70" y="164.62" width="50.93" height="30.38" rx="2" fill="#5387e6"><title>122.5 h</title></rect>
+<rect x="34.37" y="165.72" width="50.93" height="29.28" rx="2" fill="#5387e6"><title>118.0 h</title></rect>
+<rect x="98.03" y="175.52" width="50.93" height="19.48" rx="2" fill="#5387e6"><title>78.5 h</title></rect>
+<rect x="161.70" y="177.43" width="50.93" height="17.57" rx="2" fill="#5387e6"><title>70.8 h</title></rect>
+<rect x="225.37" y="154.33" width="50.93" height="40.67" rx="2" fill="#5387e6"><title>163.9 h</title></rect>
+<rect x="289.03" y="150.29" width="50.93" height="44.71" rx="2" fill="#5387e6"><title>180.2 h</title></rect>
+<rect x="352.70" y="156.99" width="50.93" height="38.01" rx="2" fill="#5387e6"><title>153.2 h</title></rect>
+<rect x="416.37" y="152.58" width="50.93" height="42.42" rx="2" fill="#5387e6"><title>171.0 h</title></rect>
+<rect x="480.03" y="135.00" width="50.93" height="60.00" rx="2" fill="#5387e6"><title>241.8 h</title></rect>
+<text x="506" y="126" font-size="14" font-weight="700" class="accent" text-anchor="middle">241.8 h</text>
+<rect x="543.70" y="155.66" width="50.93" height="39.34" rx="2" fill="#5387e6"><title>158.6 h</title></rect>
+<rect x="607.37" y="153.37" width="50.93" height="41.63" rx="2" fill="#5387e6"><title>167.8 h</title></rect>
+<rect x="671.03" y="164.62" width="50.93" height="30.38" rx="2" fill="#5387e6"><title>122.5 h</title></rect>
+<rect x="734.70" y="194.99" width="50.93" height="0.01" rx="2" fill="#5387e6"><title>0.0 h</title></rect>
 <path class="line" d="M28 196H792"/>
-<text x="60" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">2025.12</text>
-<text x="124" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">2026.01</text>
-<text x="187" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">2月</text>
-<text x="251" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">3月</text>
-<text x="314" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">4月</text>
-<text x="378" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">5月</text>
-<text x="442" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">6月</text>
-<text x="506" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">7月</text>
-<text x="569" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">8月</text>
-<text x="633" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">9月</text>
-<text x="696" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">10月</text>
-<text x="760" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">11月</text>
-<rect x="28.00" y="238" width="419.66" height="10" fill="#168a85"/>
+<text x="60" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">2026.01</text>
+<text x="124" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">2月</text>
+<text x="187" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">3月</text>
+<text x="251" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">4月</text>
+<text x="314" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">5月</text>
+<text x="378" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">6月</text>
+<text x="442" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">7月</text>
+<text x="506" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">8月</text>
+<text x="569" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">9月</text>
+<text x="633" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">10月</text>
+<text x="696" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">11月</text>
+<text x="760" y="216" font-size="12" font-weight="400" class="sub" text-anchor="middle">12月</text>
+<rect x="28.00" y="238" width="469.07" height="10" fill="#168a85"/>
 <circle cx="32" cy="271" r="4" fill="#168a85"/>
-<text x="41" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">YAML 54.9%</text>
-<rect x="447.66" y="238" width="258.24" height="10" fill="#5387e6"/>
-<circle cx="223" cy="271" r="4" fill="#5387e6"/>
-<text x="232" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Bash 33.8%</text>
-<rect x="705.90" y="238" width="79.66" height="10" fill="#a078cf"/>
-<circle cx="414" cy="271" r="4" fill="#a078cf"/>
-<text x="423" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Go 10.4%</text>
-<rect x="785.55" y="238" width="6.45" height="10" fill="#d98b36"/>
-<circle cx="605" cy="271" r="4" fill="#d98b36"/>
-<text x="614" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Markdown 0.8%</text>
+<text x="41" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Markdown 61.4%</text>
+<rect x="497.07" y="238" width="294.93" height="10" fill="#5387e6"/>
+<circle cx="414" cy="271" r="4" fill="#5387e6"/>
+<text x="423" y="275" font-size="12" font-weight="400" class="sub" text-anchor="start">Bash 38.6%</text>
 </svg>
